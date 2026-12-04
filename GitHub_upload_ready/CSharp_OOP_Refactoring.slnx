@@ -1,0 +1,12 @@
+<Solution>
+  <Project Path="Project/CLI/Project.CLI.csproj" />
+  <Project Path="Core/Characters/Core.Characters.csproj" />
+  <Project Path="Core/Text/Core.Text.csproj" />
+  <Project Path="Infra/Display/Infra.Display.csproj" />
+  <Project Path="Infra/Data/Infra.Data.csproj" />
+  <Project Path="Infra/WebApi/Infra.WebApi.csproj" />
+  <Project Path="Game.App/Game.App.csproj" />
+  <Project Path="Text.App/Text.App.csproj" />
+  <Project Path="GUI.App/GUI.App.csproj" />
+  <Project Path="Tests/Tests.csproj" />
+</Solution>
